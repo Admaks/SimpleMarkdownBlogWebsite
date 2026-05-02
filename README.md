@@ -1,0 +1,2 @@
+# SimpleMarkdownBlogWebsite
+一个使用php开发的简单的markdown博客平台
