@@ -1,0 +1,165 @@
+/* 文章列表卡片 */
+.passages-card {
+}
+
+
+.passages-card::after {
+    content: "";
+}
+
+/* 文章项样式 */
+.passage-item {
+    padding: 15px 20px;
+    border-radius: 8px;
+    background-color: #f8fafc;
+    margin-bottom: 15px;
+    transition: all 0.2s ease;
+    cursor: pointer;
+    border-left: 4px solid transparent;
+    position: relative;
+}
+
+.passage-item:last-child {
+    margin-bottom: 0;
+}
+
+.passage-item:hover {
+    background-color: #edf2f7;
+    transform: translateX(5px);
+    border-left-color: #4299e1;
+}
+
+.passage-item-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+}
+
+.passage-item-title {
+    font-weight: 600;
+    color: #2d3748;
+    margin: 0;
+    flex-grow: 1;
+}
+
+.passage-item-badges {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.public-badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 2px 8px;
+    border-radius: 12px;
+    font-size: 0.75rem;
+    font-weight: 500;
+}
+
+.public {
+    background-color: rgba(56, 161, 105, 0.1);
+    color: #2f855a;
+}
+
+.private {
+    background-color: rgba(237, 137, 54, 0.1);
+    color: #c05621;
+}
+
+.public-badge i {
+    margin-right: 3px;
+    font-size: 0.7rem;
+}
+
+/* 文章操作按钮 */
+.passage-actions {
+    display: flex;
+    gap: 8px;
+}
+
+.passage-btn {
+    background: none;
+    border: none;
+    padding: 4px 8px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.85rem;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    transition: all 0.2s ease;
+}
+
+.passage-btn.edit {
+    color: #4299e1;
+}
+
+.passage-btn.edit:hover {
+    background-color: rgba(66, 153, 225, 0.1);
+}
+
+.passage-btn.delete {
+    color: #e53e3e;
+}
+
+.passage-btn.delete:hover {
+    background-color: rgba(229, 62, 62, 0.1);
+}
+
+.passage-item-meta {
+    display: flex;
+    gap: 15px;
+    font-size: 0.85rem;
+    color: #6b7280;
+}
+
+.passage-item-content {
+    color: #4a5568;
+    font-size: 0.95rem;
+    margin: 0;
+}
+
+/* 空状态样式 */
+.empty-passages {
+    text-align: center;
+    padding: 40px 20px;
+    color: #718096;
+}
+
+.empty-passages i {
+    font-size: 50px;
+    margin-bottom: 15px;
+    color: #cbd5e0;
+}
+
+/* 按钮样式 */
+.card-container .action-button,
+.modal-backdrop .action-button,
+.delete-confirm-modal .action-button {
+    display: inline-flex;
+    align-items: center;
+    padding: 8px 16px;
+}
+
+/* 响应式调整 */
+@media (max-width: 768px) {
+    .passages-card {
+        padding: 25px 20px;
+    }
+
+    .passage-item-header {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .passage-item-badges {
+        width: 100%;
+        justify-content: space-between;
+    }
+
+    .passage-item-meta {
+        flex-wrap: wrap;
+    }
+}

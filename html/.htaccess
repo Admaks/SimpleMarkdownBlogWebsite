@@ -1,0 +1,6 @@
+# 启用 Rewrite 模块（若未启用，部分服务器需加这行）
+RewriteEngine On
+
+# 核心配置：将 404 错误指向 404.php（路径以网站根目录为起点）
+ErrorDocument 404 /not_found.php
+ErrorDocument 403 /forbidden.php
